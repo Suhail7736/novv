@@ -1,0 +1,58 @@
+brew install git
+
+git --version
+
+git config --global user.name "Aswath"
+git config --global user.email "aswathkmadhu@gmail.com"
+git config --list
+
+on folder
+---------
+initialise local git repository (hidden)
+git init
+git status
+
+to track
+--------
+
+to track all : git add .
+to track one file : git add "filename" 
+to track multiple file : git add file1 file2
+to track specific format of files : git add *.txt
+
+to commit
+---------
+git commit -m "Initial commit"
+git log
+
+to checkout
+-----------
+to go back to former version:
+git checkout (commitid)
+git checkout (commit id) -- filename
+git checkout 98bafda90b878bc3b -- work.py
+
+
+to save a perticular version as anew file
+-----------------------------------------
+git show (commit id):filename > newfilename
+git show 3e7666d3dec:work.py > new_work.py
+
+
+
+git remote add project https://github.com/Aswathmadhu/git_temp.git
+git remote -v
+
+git push project master
+
+git pull project master
+
+
+
+
+git requirement 
+---------------
+
+pip freeze > reqquirements.txt
+
+to ignore env folder : create .gitignore and put env/
