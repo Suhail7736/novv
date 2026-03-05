@@ -67,3 +67,6 @@ pip freeze > reqquirements.txt
 pip freeze > requirements.txt
 
 to ignore env folder : create .gitignore and put env/
+
+
+
