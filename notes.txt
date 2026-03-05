@@ -6,9 +6,11 @@ git config --global user.name "Aswath"
 git config --global user.email "aswathkmadhu@gmail.com"
 git config --list
 
+
 on folder
 ---------
 initialise local git repository (hidden)
+initialize local git repository (hidden)
 git init
 git status
 
@@ -37,6 +39,14 @@ to save a perticular version as anew file
 -----------------------------------------
 git show (commit id):filename > newfilename
 git show 3e7666d3dec:work.py > new_work.py
+git checkout 11f600 -- work.py
+
+
+to save a particular version as anew file
+-----------------------------------------
+git show (commit id):filename > newfilename
+git show c8e68395fd3dec:work.py > new_work.py
+
 
 
 
@@ -54,5 +64,6 @@ git requirement
 ---------------
 
 pip freeze > reqquirements.txt
+pip freeze > requirements.txt
 
 to ignore env folder : create .gitignore and put env/
