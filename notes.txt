@@ -6,8 +6,10 @@ git config --global user.name "Aswath"
 git config --global user.email "aswathkmadhu@gmail.com"
 git config --list
 
+
 on folder
 ---------
+initialise local git repository (hidden)
 initialize local git repository (hidden)
 git init
 git status
@@ -30,6 +32,13 @@ to checkout
 to go back to former version:
 git checkout (commitid)
 git checkout (commit id) -- filename
+git checkout 98bafda90b878bc3b -- work.py
+
+
+to save a perticular version as anew file
+-----------------------------------------
+git show (commit id):filename > newfilename
+git show 3e7666d3dec:work.py > new_work.py
 git checkout 11f600 -- work.py
 
 
@@ -54,6 +63,7 @@ git pull project master
 git requirement 
 ---------------
 
+pip freeze > reqquirements.txt
 pip freeze > requirements.txt
 
 to ignore env folder : create .gitignore and put env/
